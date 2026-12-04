@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eaf2f8;
+        }
+
+        .container {
+            width: 400px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: blue;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            margin: 8px 0 15px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"] {
+            width: 95%;
+            padding: 9px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        select {
+            width: 100%;
+            padding: 9px;
+        }
+
+        .option {
+            margin: 8px 0 15px;
+        }
+
+        button {
+            padding: 10px;
+            width: 48%;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .submit {
+            background-color: green;
+        }
+
+        .reset {
+            background-color: red;
+        }
+
+        #message {
+            text-align: center;
+            color: green;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration</h2>
+
+    <form id="myForm">
+
+        <!-- Student Name -->
+        <label>Student Name</label><br>
+        <input type="text"
+               placeholder="Enter your name"
+               required><br>
+
+        <!-- Email -->
+        <label>Email Address</label><br>
+        <input type="email"
+               placeholder="Enter your email"
+               required><br>
+
+        <!-- Mobile Number -->
+        <label>Mobile Number</label><br>
+        <input type="tel"
+               placeholder="Enter 10-digit mobile number"
+               pattern="[6-9][0-9]{9}"
+               maxlength="10"
+               required><br>
+
+        <!-- Aadhaar Number -->
+        <label>Aadhaar Number</label><br>
+        <input type="text"
+               placeholder="Enter 12-digit Aadhaar number"
+               pattern="[0-9]{12}"
+               maxlength="12"
+               required><br>
+
+        <!-- Date of Birth -->
+        <label>Date of Birth</label><br>
+        <input type="date" required><br>
+
+        <!-- Radio Buttons -->
+        <label>Gender</label>
+
+        <div class="option">
+            <input type="radio" name="gender"
+                   value="Male" required> Male
+
+            <input type="radio" name="gender"
+                   value="Female"> Female
+
+            
+        </div>
+
+        <!-- Checkboxes -->
+        <label>Hobbies</label>
+
+        <div class="option">
+            <input type="checkbox" name="hobby"
+                   value="Sports"> Sports
+
+            <input type="checkbox" name="hobby"
+                   value="Music"> Music
+
+            <input type="checkbox" name="hobby"
+                   value="Reading"> Reading
+        </div>
+
+        <!-- Select Options -->
+        <label>Select Department</label><br>
+
+        <select name="department" required>
+            <option value="">-- Select Department --</option>
+            <option value="CSE">Computer Science</option>
+            <option value="ECE">Electronics</option>
+            <option value="EEE">Electrical</option>
+            <option value="MECH">Mechanical</option>
+            <option value="CIVIL">Civil</option>
+        </select><br><br>
+
+        <!-- File Upload -->
+        <label>Upload Student Photo</label><br>
+        <input type="file"
+               accept="image/*"
+               required><br><br>
+
+        <!-- Submit and Reset -->
+        <button type="submit" class="submit">
+            Submit
+        </button>
+
+        <button type="reset" class="reset">
+            Reset
+        </button>
+
+    </form>
+
+    <!-- Success Message -->
+    <p id="message"></p>
+
+</div>
+
+<script>
+
+    let form = document.getElementById("myForm");
+
+    form.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        document.getElementById("message").innerHTML =
+            "Registration Successful! Thank You.";
+
+        form.reset();
+
+    });
+
+    form.addEventListener("reset", function() {
+        document.getElementById("message").innerHTML = "";
+    });
+
+</script>
+
+</body>
+</html>

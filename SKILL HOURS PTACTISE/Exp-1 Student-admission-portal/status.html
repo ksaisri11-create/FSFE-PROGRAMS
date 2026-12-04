@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KL Admissions | Track Application Status</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">KL Admissions</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Programmes</a></li>
+          <li><a href="apply.html">Apply Online</a></li>
+          <li><a href="status.html" aria-current="page">Track Status</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-outline" aria-label="Toggle dark mode">🌓 Theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="status-lookup">
+      <h1>Application Status Dashboard</h1>
+      <form id="lookup-form" class="inline-form">
+        <label for="appIdInput" class="visually-hidden">Application ID</label>
+        <input type="text" id="appIdInput" placeholder="Enter Application ID (e.g., APP-2026-101)" required />
+        <button type="submit" class="btn-primary">Check Status</button>
+      </form>
+    </section>
+
+    <section id="status-result" class="dashboard-panel" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 University Admissions Office.</p>
+      <p class="team-credit">Prepared by FSDFEF TEAM, FED , KLH.</p>
+    </div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

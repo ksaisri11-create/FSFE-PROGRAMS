@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KL Campus Store | Catalogue</title>
+  <link rel="stylesheet" href="css/store.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container flex-between">
+      <a href="index.html" class="logo">KL Campus Store</a>
+      <nav aria-label="Store Navigation">
+        <a href="index.html" aria-current="page">Catalogue</a>
+        <a href="cart.html">Cart (<span id="nav-cart-count">0</span>)</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="toolbar" aria-label="Product Search and Filters">
+      <input type="search" id="search-input" placeholder="Search lab coats, calculators, hoodies..." aria-label="Search products" />
+      <select id="category-select" aria-label="Filter by category">
+        <option value="all">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Apparel">Apparel</option>
+        <option value="Stationery">Stationery</option>
+      </select>
+    </section>
+
+    <section id="product-grid" class="product-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 KL Campus Store.</p>
+      <p class="team-credit">Prepared by FSDFEF TEAM, FED , KLH.</p>
+    </div>
+  </footer>
+  <script src="js/store.js" defer></script>
+</body>
+</html>

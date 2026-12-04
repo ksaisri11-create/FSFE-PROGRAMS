@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KL Campus Store | Checkout</title>
+  <link rel="stylesheet" href="css/store.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container flex-between">
+      <a href="index.html" class="logo">KL Campus Store</a>
+      <nav aria-label="Store Navigation">
+        <a href="index.html">Catalogue</a>
+        <a href="cart.html">Cart (<span id="nav-cart-count">0</span>)</a>
+        <a href="checkout.html" aria-current="page">Checkout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container checkout-grid">
+    <section class="panel">
+      <h1>Delivery &amp; Payment</h1>
+      <form id="checkout-form">
+        <label for="custName">Student / Faculty Name *</label>
+        <input type="text" id="custName" required placeholder="e.g., Priya Nair" />
+
+        <label for="rollNo">University ID / Roll No *</label>
+        <input type="text" id="rollNo" required placeholder="e.g., 2400030145" />
+
+        <label for="hostel">Hostel Block / Department Address *</label>
+        <input type="text" id="hostel" required placeholder="Block C, Room 204" />
+
+        <label for="payMethod">Payment Mode</label>
+        <select id="payMethod">
+          <option value="UPI">UPI / QR Instant Pay</option>
+          <option value="Card">Debit / Credit Card</option>
+          <option value="COD">Campus Pickup (Pay on Delivery)</option>
+        </select>
+
+        <button type="submit" class="btn-buy">Place Order</button>
+      </form>
+      <div id="order-receipt" class="receipt hidden" role="status"></div>
+    </section>
+
+    <aside class="panel" id="checkout-summary"></aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 KL Campus Store.</p>
+      <p class="team-credit">Prepared by FSDFEF TEAM, FED , KLH.</p>
+    </div>
+  </footer>
+  <script src="js/store.js" defer></script>
+</body>
+</html>

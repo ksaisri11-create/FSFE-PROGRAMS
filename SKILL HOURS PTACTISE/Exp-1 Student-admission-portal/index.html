@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KL Admissions | Programme Explorer</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">KL Admissions</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Programmes</a></li>
+          <li><a href="apply.html">Apply Online</a></li>
+          <li><a href="status.html">Track Status</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-outline" aria-label="Toggle dark mode">🌓 Theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Shape Your Future in Engineering &amp; Sciences</h1>
+      <p>Explore undergraduate and postgraduate programmes for the 2026–2027 academic session.</p>
+      <div class="filter-bar" role="group" aria-label="Filter programmes by degree">
+        <button class="filter-btn active" data-filter="all">All Programmes</button>
+        <button class="filter-btn" data-filter="ug">Undergraduate (B.Tech)</button>
+        <button class="filter-btn" data-filter="pg">Postgraduate (M.Tech)</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="prog-heading">
+      <h2 id="prog-heading" class="visually-hidden">Available Programmes</h2>
+      <div id="programme-grid" class="card-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 University Admissions Office. Built with Semantic HTML, CSS Grid &amp; ES6+.</p>
+      <p class="team-credit">Prepared by FSDFEF TEAM, FED , KLH.</p>
+    </div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

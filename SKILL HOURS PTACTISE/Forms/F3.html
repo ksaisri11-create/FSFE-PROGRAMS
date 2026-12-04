@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Module 1 Engineering Reference: Semantic HTML, Browser Rendering Pipeline, Accessibility, and Forms." />
+  <title>Module 1: Web Foundations &amp; Semantic HTML</title>
+  <link rel="canonical" href="https://example.edu/courses/web-foundations/module-1" />
+</head>
+<body>
+  <!-- Skip link for keyboard-only users to bypass repetitive navigation -->
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Web Engineering Foundations</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#rendering-pipeline">Rendering Pipeline</a></li>
+        <li><a href="#architecture-diagram">Architecture Diagram</a></li>
+        <li><a href="#enrollment-form">Lab Enrollment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article aria-labelledby="article-heading">
+      <header>
+        <h2 id="article-heading">Module 1: How Browsers Turn Markup into Pixels</h2>
+        <p>Published on <time datetime="2026-11-14">November 14, 2026</time></p>
+      </header>
+
+      <section id="rendering-pipeline" aria-labelledby="pipeline-heading">
+        <h3 id="pipeline-heading">1. The Critical Rendering Path</h3>
+        <p>
+          When an <strong>HTTPS</strong> response delivers HTML bytes, the browser constructs the
+          <abbr title="Document Object Model">DOM</abbr> and <abbr title="CSS Object Model">CSSOM</abbr>
+          in parallel before computing layout geometry and painting pixels.
+        </p>
+        <ol>
+          <li>Parse HTML tokens into the <strong>DOM</strong> tree.</li>
+          <li>Parse CSS rules into the <strong>CSSOM</strong> tree.</li>
+          <li>Combine visible nodes into the <strong>Render Tree</strong>.</li>
+          <li>Compute exact box coordinates during <strong>Layout</strong>.</li>
+          <li>Rasterize and composite layers during <strong>Paint</strong>.</li>
+        </ol>
+      </section>
+
+      <section id="architecture-diagram" aria-labelledby="diagram-heading">
+        <h3 id="diagram-heading">2. Pipeline Visual Reference</h3>
+        <figure>
+          <picture>
+            <source srcset="critical-rendering-path.webp" type="image/webp" />
+            <img
+              src="critical-rendering-path.png"
+              alt="Flowchart showing DOM and CSSOM merging into Render Tree, followed by Layout and Paint"
+              width="960"
+              height="400"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <figcaption>Figure 1.1: Stages of the browser rendering pipeline from raw bytes to composited frames.</figcaption>
+        </figure>
+      </section>
+
+      <aside aria-label="Engineering Best Practice">
+        <h4>Engineering Contract Rule</h4>
+        <p>
+          Always author semantic HTML first. CSS and JavaScript enhance the document contract; they should never be used to repair broken document structure.
+        </p>
+      </aside>
+    </article>
+
+    <section id="enrollment-form" aria-labelledby="form-heading">
+      <h2 id="form-heading">Module 1 Practical Lab Registration</h2>
+      <form action="/api/labs/enroll" method="POST">
+        <fieldset>
+          <legend>Student &amp; Environment Details</legend>
+
+          <div>
+            <label for="student-name">Full Name (required)</label>
+            <input
+              id="student-name"
+              name="studentName"
+              type="text"
+              required
+              minlength="2"
+              autocomplete="name"
+              placeholder="Aarav Sharma"
+            />
+          </div>
+
+          <div>
+            <label for="student-email">University Email (required)</label>
+            <input
+              id="student-email"
+              name="studentEmail"
+              type="email"
+              required
+              autocomplete="email"
+              placeholder="aarav@university.edu"
+            />
+          </div>
+
+          <div>
+            <label for="github-handle">GitHub Profile URL</label>
+            <input
+              id="github-handle"
+              name="githubUrl"
+              type="url"
+              placeholder="https://github.com/username"
+            />
+          </div>
+
+          <fieldset>
+            <legend>Preferred Lab Batch</legend>
+            <div>
+              <input id="batch-morning" name="batch" type="radio" value="morning" required />
+              <label for="batch-morning">Morning Session (09:00 IST)</label>
+            </div>
+            <div>
+              <input id="batch-evening" name="batch" type="radio" value="evening" />
+              <label for="batch-evening">Evening Session (18:00 IST)</label>
+            </div>
+          </fieldset>
+
+          <div>
+            <input id="a11y-check" name="a11yAcknowledged" type="checkbox" required />
+            <label for="a11y-check">I will validate my lab submission with keyboard-only navigation.</label>
+          </div>
+
+          <button type="submit">Submit Lab Registration</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Web Systems Engineering Curriculum. Built on WHATWG &amp; W3C Standards.</p>
+  </footer>
+</body>
+</html>

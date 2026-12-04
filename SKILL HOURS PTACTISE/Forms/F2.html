@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eaf2f8;
+        }
+
+        .container {
+            width: 60%;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: white;
+            border: 2px solid navy;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: navy;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        .btn {
+            width: 100px;
+            background-color: navy;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration Form</h2>
+
+    <form onsubmit="return registerStudent()">
+
+        <label>Student Name:</label>
+        <input type="text" id="name" placeholder="Enter student name" required>
+
+        <label>Roll Number:</label>
+        <input type="text" placeholder="Enter roll number" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number">
+
+        <label>Date of Birth:</label>
+        <input type="date">
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+       
+
+        <label>Department:</label>
+        <select required>
+            <option value="">Select Department</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>IT</option>
+            <option>CSM</option>
+        </select>
+
+        <label>Cluster:</label>
+        <select>
+            <option>Select Cluster</option>
+            <option>Cluster 1</option>
+            <option>Cluster 2</option>
+            <option>Cluster 3</option>
+        </select>
+
+        <label>Section:</label>
+        <select>
+            <option>Select Section</option>
+            <option>A</option>
+            <option>B</option>
+            <option>C</option>
+        </select>
+
+        <label>Subject:</label>
+        <select>
+            <option>Select Subject</option>
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JavaScript</option>
+            <option>React</option>
+        </select>
+
+        <label>Faculty Name:</label>
+        <input type="text" placeholder="Enter faculty name">
+
+        <label>Skills:</label>
+        <input type="checkbox" name="skills" value="HTML"> HTML
+        <input type="checkbox" name="skills" value="CSS"> CSS
+        <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+
+        <label>Address:</label>
+        <textarea rows="4" placeholder="Enter address"></textarea>
+
+        <label>Upload Photo:</label>
+        <input type="file" accept="image/*">
+
+        <label>Favourite Color:</label>
+        <input type="color">
+
+        <label>Website:</label>
+        <input type="url" placeholder="Enter website URL">
+
+        <label>Age:</label>
+        <input type="number" min="15" max="60">
+
+        <label>Preferred Time:</label>
+        <input type="time">
+
+        <label>Month:</label>
+        <input type="month">
+
+        <label>Week:</label>
+        <input type="week">
+
+        <label>Search:</label>
+        <input type="search" placeholder="Search here">
+
+        <label>Range:</label>
+        <input type="range" min="0" max="100">
+
+        <br><br>
+
+        <input type="checkbox" required>
+        I agree to the terms and conditions.
+
+        <br>
+
+        <input type="submit" class="btn" value="Register">
+        <input type="reset" class="btn" value="Reset">
+
+    </form>
+
+</div>
+
+<script>
+    function registerStudent() {
+        let name = document.getElementById("name").value;
+
+        alert("Registration Successful!\nWelcome " + name);
+
+        return false;
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multimedia Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eaf2f8;
+            text-align: center;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        .box {
+            background-color: white;
+            width: 600px;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px gray;
+        }
+
+        img {
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>KLH UNIVERSITY</h1>
+
+    <!-- IMAGE -->
+    <div class="box">
+        <h2>College Image</h2>
+
+        <img src="KLHI.png"
+             alt="College Building"
+             width="400">
+    </div>
+
+    <!-- AUDIO -->
+    <div class="box">
+        <h2>College Welcome Audio</h2>
+
+        <audio controls>
+            <source src="FOREST.mp3"
+                    type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- VIDEO -->
+    <div class="box">
+        <h2>College Campus Video</h2>
+
+        <video width="450"
+               controls
+               poster="KLHI.png">
+
+            <source src="NATURE.mp4"
+                    type="video/mp4">
+        </video>
+    </div>
+
+</body>
+</html>

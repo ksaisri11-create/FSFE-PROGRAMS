@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KL Admissions | Online Application</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">KL Admissions</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Programmes</a></li>
+          <li><a href="apply.html" aria-current="page">Apply Online</a></li>
+          <li><a href="status.html">Track Status</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-outline" aria-label="Toggle dark mode">🌓 Theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="form-card">
+      <h1>Online Admission Application</h1>
+      <p>All fields marked with <span aria-hidden="true">*</span> are required.</p>
+
+      <form id="admission-form" novalidate>
+        <fieldset>
+          <legend>Personal Details</legend>
+          <div class="form-group">
+            <label for="fullName">Full Name (as per 10th Certificate) *</label>
+            <input type="text" id="fullName" name="fullName" required minlength="3" placeholder="e.g., Ananya Sharma" />
+            <small class="error-msg" aria-live="polite"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="ananya@example.com" />
+              <small class="error-msg" aria-live="polite"></small>
+            </div>
+            <div class="form-group">
+              <label for="phone">Mobile Number (10 digits) *</label>
+              <input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}" placeholder="9876543210" />
+              <small class="error-msg" aria-live="polite"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Academic Preferences</legend>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="programme">Select Programme *</label>
+              <select id="programme" name="programme" required>
+                <option value="">-- Choose a Programme --</option>
+                <option value="B.Tech CSE">B.Tech Computer Science &amp; Engineering</option>
+                <option value="B.Tech AI & DS">B.Tech Artificial Intelligence &amp; Data Science</option>
+                <option value="B.Tech ECE">B.Tech Electronics &amp; Communication</option>
+                <option value="M.Tech Cyber Security">M.Tech Cyber Security</option>
+              </select>
+              <small class="error-msg" aria-live="polite"></small>
+            </div>
+            <div class="form-group">
+              <label for="percentage">10+2 / Qualifying Percentage (%) *</label>
+              <input type="number" id="percentage" name="percentage" required min="50" max="100" step="0.1" placeholder="88.5" />
+              <small class="error-msg" aria-live="polite"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="docUpload">Upload Marksheet (PDF/JPG) *</label>
+            <input type="file" id="docUpload" name="docUpload" accept=".pdf,.jpg,.jpeg,.png" required />
+            <small class="error-msg" aria-live="polite"></small>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn-primary">Submit Application</button>
+      </form>
+
+      <div id="submission-banner" class="alert-success hidden" role="status"></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 University Admissions Office.</p>
+      <p class="team-credit">Prepared by FSDFEF TEAM, FED , KLH.</p>
+    </div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
